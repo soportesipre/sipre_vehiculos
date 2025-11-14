@@ -27,11 +27,11 @@ public class InvoiceService implements IInvoiceService {
     @Override
     public JsonApiResponse findAll() {
 
-         List<Invoice> invoices = (List<Invoice>) ir.findByIdDepartamentoOrigenFactura(2L);
+        List<Invoice> invoices = (List<Invoice>) ir.findByIdDepartamentoOrigenFactura(2L);
 
         // Convertir a InvoiceDetailsDto primero
         List<InvoiceDetailsDto> invoiceDtos = imp.invoiceToInvoiceDto(invoices);
-        
+
         // Mapear manualmente a garantiaDto
         List<garantiaDto> garantiaDtos = mg.mapToGarantiaDto(invoiceDtos);
 
@@ -43,6 +43,4 @@ public class InvoiceService implements IInvoiceService {
                 .build();
     }
 
-    
-     
 }

@@ -23,6 +23,7 @@ public class UnidadFisicaSumaryDto {
     private String serial_chasis;
     private String placa;
     private String kilometraje;
+    private String estado_compra;
     private LocalDate fecha_fabricacion;
     private AnAnoSumaryDto anAno;
     private AnUsoSumaryDto anUso;

@@ -62,4 +62,6 @@ public class UnidadFisica {
     private String serial_chasis;
     @Column(name="kilometraje")
     private String kilometraje;
+    @Column(name="estado_compra")
+    private String estado_compra;
 }
