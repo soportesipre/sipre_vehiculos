@@ -18,6 +18,7 @@ public class InvoiceService implements IInvoiceService {
     @Autowired
     private IInvoiceRepository ir;
 
+
     @Autowired
     private InvoiceMapper imp;
 
@@ -36,6 +37,8 @@ public class InvoiceService implements IInvoiceService {
         List<garantiaDto> garantiaDtos = mg.mapToGarantiaDto(invoiceDtos);
 
 
+        
+        
         return JsonApiResponse.builder()
                 .message(HttpStatus.OK.getReasonPhrase())
                 .code(HttpStatus.OK.value())

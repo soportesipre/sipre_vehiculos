@@ -20,7 +20,6 @@ public class garantiaDto {
     private String vehSerialMotor; // serial del motor del vehiculo
     private String vehCertificadoOrigen;// null no se guarda en la bd de sipre
     private String vehPlaca;    //placa del vehiculo
-    private String edoCodigo; // estado del pais en el que se compró el vehiculo
     private String vehAno; // año de fabricación
     private String ttrCodigo; // tipo de  transmision del vehiculo
     private String tuvCodigo; //tipo del vehiculo (en el sistema de sipre es uso del vehiculo , particular, comercial)
@@ -74,5 +73,7 @@ public class garantiaDto {
     private String  conCodigo; // consencionario donde se vendió el vehiculo
     private LocalDate pvhFechaDeCompra; //fecha de compra de la factura
     private String pvhFactura; // numero de factura
+    private String edoCodigo; // estado del pais en el que se compró el vehiculo
+
 
 }

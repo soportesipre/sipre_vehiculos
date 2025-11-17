@@ -64,4 +64,6 @@ public class UnidadFisica {
     private String kilometraje;
     @Column(name="estado_compra")
     private String estado_compra;
+    @Column(name = "estado_venta")
+    private String estado_venta;
 }

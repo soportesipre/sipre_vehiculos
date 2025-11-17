@@ -16,4 +16,6 @@ public class FacturaDto {
     private String  conCodigo; // consencionario donde se vendió el vehiculo
     private LocalDate pvhFechaDeCompra; //fecha de compra de la factura
     private String pvhFactura; // numero de factura
+    private String edoCodigo; // estado del pais en el que se compró el vehiculo
+
 }

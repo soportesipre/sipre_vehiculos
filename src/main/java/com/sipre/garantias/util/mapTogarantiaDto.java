@@ -5,6 +5,7 @@ import java.util.List;
 import java.util.function.Supplier;
 import org.springframework.stereotype.Component;
 import com.sipre.garantias.dtos.garantia.garantiaDto;
+import com.sipre.garantias.dtos.garantia.vehiculoDto;
 import com.sipre.garantias.dtos.invoice.InvoiceDetailsDto;
 import com.sipre.garantias.dtos.invoicedetails.InvoiceDetailsSumaryDto;
 
@@ -31,6 +32,8 @@ public class mapTogarantiaDto {
         
         return result;
     }
+
+    
 
     public garantiaDto buildGarantiaDto(InvoiceDetailsDto invoiceDto, InvoiceDetailsSumaryDto detail) {
         if (detail == null || detail.getUnidadFisica() == null) {
@@ -100,6 +103,11 @@ public class mapTogarantiaDto {
                 .pvhFactura(invoiceDto.getNumeroFactura())
                 .build();
     }
+
+
+   
+
+
 
     private <T> T getSafeValue(Supplier<T> supplier) {
         try {

@@ -24,6 +24,7 @@ public class UnidadFisicaSumaryDto {
     private String placa;
     private String kilometraje;
     private String estado_compra;
+    private String estado_venta;
     private LocalDate fecha_fabricacion;
     private AnAnoSumaryDto anAno;
     private AnUsoSumaryDto anUso;
